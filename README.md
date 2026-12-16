@@ -2,7 +2,11 @@
 
 Webhand is a Chrome side panel that reads and works websites for you, with the AI model you choose.
 
-**[Download the latest version (0.1.2)](https://github.com/SijjeelAhmedQ/webhand/raw/main/webhand.zip)**
+**[Download the latest version (0.1.3)](https://github.com/SijjeelAhmedQ/webhand/raw/main/webhand.zip)**
+
+Only download Webhand from this page (`github.com/SijjeelAhmedQ/webhand`). A copy from anywhere else may have been changed, and the extension can read every site you open. To check a ZIP you were given, compare its SHA-256 with this one (in PowerShell: `Get-FileHash webhand.zip`):
+
+`D15ED2DD692456D96F13753D8E966218B68A03DD288D0ED5153514210757AF0F`
 
 You need an account to use it. Accounts are by invitation: your admin adds you, and you get an e-mail to set your password.
 
