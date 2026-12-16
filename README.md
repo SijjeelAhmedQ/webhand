@@ -2,7 +2,7 @@
 
 Webhand is a Chrome side panel that reads and works websites for you, with the AI model you choose.
 
-**[Download the latest version (0.1.1)](https://github.com/SijjeelAhmedQ/webhand/raw/main/webhand.zip)**
+**[Download the latest version (0.1.2)](https://github.com/SijjeelAhmedQ/webhand/raw/main/webhand.zip)**
 
 You need an account to use it. Accounts are by invitation: your admin adds you, and you get an e-mail to set your password.
 
