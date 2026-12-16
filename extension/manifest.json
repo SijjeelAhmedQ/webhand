@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Webhand",
   "short_name": "Webhand",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Tell it what you want — it reads and works the website for you. Works on any site, with the AI model you choose.",
   "minimum_chrome_version": "116",
   "icons": {
