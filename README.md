@@ -1,32 +1,32 @@
-# Webhand
+# Octans Pilot
 
-Webhand is a Chrome side panel that reads and works websites for you, with the AI model you choose.
+Octans Pilot is a Chrome side panel that reads and works websites for you, with the AI model you choose.
 
-**[Download the latest version (0.1.4)](https://github.com/SijjeelAhmedQ/webhand/raw/main/webhand.zip)**
+**[Download the latest version (0.1.6)](https://github.com/SijjeelAhmedQ/webhand/raw/main/webhand.zip)**
 
-Only download Webhand from this page (`github.com/SijjeelAhmedQ/webhand`). A copy from anywhere else may have been changed, and the extension can read every site you open. To check a ZIP you were given, compare its SHA-256 with this one (in PowerShell: `Get-FileHash webhand.zip`):
+Only download Octans Pilot from this page (`github.com/SijjeelAhmedQ/webhand`). A copy from anywhere else may have been changed, and the extension can read every site you open. To check a ZIP you were given, compare its SHA-256 with this one (in PowerShell: `Get-FileHash webhand.zip`):
 
-`0E436677BE08941B9A9413AE977398834DA0C2A85861ABDE0BBFDA369F331D72`
+`9A0345951708950B41885939F6D1B522CE60DA347474873C55838C3D4D83EA4A`
 
 You need an account to use it. Accounts are by invitation: your admin adds you, and you get an e-mail to set your password.
 
 ## Install
 
 1. Download the ZIP from the link above.
-2. Extract it to a folder you will keep, for example `C:\Webhand`. Don't delete or move this folder later: Chrome runs the extension from it.
+2. Extract it to a folder you will keep, for example `C:\OctansPilot`. Don't delete or move this folder later: Chrome runs the extension from it.
 3. Open `chrome://extensions` in Chrome.
 4. Turn on **Developer mode** (top right).
 5. Click **Load unpacked** and choose the folder that has `manifest.json` in it.
-6. Click the Webhand icon in the toolbar and sign in.
+6. Click the Octans Pilot icon in the toolbar and sign in.
 7. Open **Settings → Models** and add your AI service's API key.
 
 ## Update
 
-Webhand tells you when a new version is available. To update:
+Octans Pilot tells you when a new version is available. To update:
 
 1. Download the ZIP again from the link above.
 2. Extract it into the **same folder** as before, and choose **Replace the files**.
-3. Open `chrome://extensions` and click the reload icon on Webhand.
+3. Open `chrome://extensions` and click the reload icon on Octans Pilot.
 
 Don't remove the extension to update it. Removing it deletes the API keys saved in that browser.
 
