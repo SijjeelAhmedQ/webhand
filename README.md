@@ -2,11 +2,11 @@
 
 Octans Pilot is a Chrome side panel that reads and works websites for you, with the AI model you choose.
 
-**[Download the latest version (0.1.6)](https://github.com/SijjeelAhmedQ/webhand/raw/main/webhand.zip)**
+**[Download the latest version (0.1.7)](https://github.com/SijjeelAhmedQ/webhand/raw/main/webhand.zip)**
 
 Only download Octans Pilot from this page (`github.com/SijjeelAhmedQ/webhand`). A copy from anywhere else may have been changed, and the extension can read every site you open. To check a ZIP you were given, compare its SHA-256 with this one (in PowerShell: `Get-FileHash webhand.zip`):
 
-`9A0345951708950B41885939F6D1B522CE60DA347474873C55838C3D4D83EA4A`
+`41709868BECD66986AD71CA3118FA6B4377D3242BEEC88BC63C64757B1363F00`
 
 You need an account to use it. Accounts are by invitation: your admin adds you, and you get an e-mail to set your password.
 
